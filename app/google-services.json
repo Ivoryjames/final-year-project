@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "665286039531",
+    "project_id": "mat-system-ea685",
+    "storage_bucket": "mat-system-ea685.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:665286039531:android:9fc7126d6d3bfc112bebae",
+        "android_client_info": {
+          "package_name": "com.mat.matatu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcC0dxytOqc_DaiP1Y4lmqWQnFymERElQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
